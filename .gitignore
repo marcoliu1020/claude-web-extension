@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 打包產物
+*.zip
+*.crx
+*.pem
+
+# 如果未來加入 Node.js 工具鏈
+node_modules/
+package-lock.json
+dist/

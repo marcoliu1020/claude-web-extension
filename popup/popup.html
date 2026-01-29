@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Prompt Picker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Prompt 管理</h1>
+      <button id="add-btn" class="btn-primary">+ 新增</button>
+    </header>
+
+    <div id="prompt-list" class="prompt-list">
+      <!-- Prompts will be rendered here -->
+    </div>
+
+    <div id="empty-state" class="empty-state" style="display: none;">
+      <p>尚無任何 Prompt</p>
+      <p class="hint">點擊上方「新增」按鈕來建立你的第一個 Prompt</p>
+    </div>
+
+    <!-- Add/Edit Modal -->
+    <div id="modal" class="modal" style="display: none;">
+      <div class="modal-content">
+        <h2 id="modal-title">新增 Prompt</h2>
+        <form id="prompt-form">
+          <input type="hidden" id="prompt-id">
+          <div class="form-group">
+            <label for="prompt-name">名稱</label>
+            <input type="text" id="prompt-name" placeholder="例如：程式碼審查" required>
+          </div>
+          <div class="form-group">
+            <label for="prompt-content">內容</label>
+            <textarea id="prompt-content" rows="6" placeholder="輸入你的 prompt 內容..." required></textarea>
+          </div>
+          <div class="modal-actions">
+            <button type="button" id="cancel-btn" class="btn-secondary">取消</button>
+            <button type="submit" class="btn-primary">儲存</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <span class="shortcut-hint">快捷鍵：Ctrl+Shift+P (Mac: Cmd+Shift+P)</span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
