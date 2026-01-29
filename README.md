@@ -2,10 +2,16 @@
 
 Chrome 擴展，讓你在 Claude 網頁版快速選擇並插入個人化的 prompts。
 
+## 截圖
+
+| Popup 管理介面 | Prompt 選擇器 |
+|:---:|:---:|
+| ![Popup](screenshots/popup.png) | ![Picker](screenshots/picker.png) |
+
 ## 功能
 
 - **Prompt 管理**：透過擴展 Popup 介面新增、編輯、刪除個人化 prompts
-- **快捷鍵觸發**：按下 `Cmd+Shift+P`（Mac）或 `Ctrl+Shift+P`（Windows/Linux）開啟選擇器
+- **快捷鍵觸發**：按下 `Option+C` 開啟選擇器（可自訂）
 - **搜尋過濾**：在選擇器中快速搜尋 prompts
 - **鍵盤導航**：支援方向鍵選擇、Enter 確認、Esc 關閉
 - **深色模式**：自動適應系統主題
@@ -30,10 +36,17 @@ Chrome 擴展，讓你在 Claude 網頁版快速選擇並插入個人化的 prom
 ### 插入 Prompt
 
 1. 前往 https://claude.ai
-2. 按下快捷鍵開啟選擇器
+2. 按下 `Option+C` 開啟選擇器
 3. 輸入關鍵字搜尋或使用方向鍵瀏覽
 4. 點擊或按 Enter 選擇 prompt
 5. 內容會自動插入輸入框
+
+### 自訂快捷鍵
+
+1. 前往 `chrome://extensions/shortcuts`
+2. 找到「Claude Prompt Picker」
+3. 點擊「開啟 Prompt 選擇器」旁的輸入框
+4. 按下你想要的快捷鍵組合
 
 ## 專案結構
 
