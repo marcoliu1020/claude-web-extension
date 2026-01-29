@@ -26,8 +26,8 @@
   "commands": {
     "open-prompt-picker": {
       "suggested_key": {
-        "default": "Ctrl+Shift+P",
-        "mac": "Command+Shift+P"
+        "default": "Alt+C",
+        "mac": "Alt+C"
       },
       "description": "開啟 Prompt 選擇器"
     }

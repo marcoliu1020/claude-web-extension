@@ -182,5 +182,34 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
+// Handle customize shortcut link
+document.getElementById('customize-shortcut').addEventListener('click', (e) => {
+  e.preventDefault();
+  chrome.tabs.create({ url: 'chrome://extensions/shortcuts' });
+});
+
+// Update shortcut display
+async function updateShortcutDisplay() {
+  const commands = await chrome.commands.getAll();
+  const pickerCommand = commands.find(cmd => cmd.name === 'open-prompt-picker');
+  const shortcutEl = document.getElementById('current-shortcut');
+
+  if (pickerCommand && pickerCommand.shortcut) {
+    // Convert to Mac-friendly format
+    let shortcut = pickerCommand.shortcut;
+    if (navigator.platform.includes('Mac')) {
+      shortcut = shortcut
+        .replace('Alt', 'Option')
+        .replace('Ctrl', '⌃')
+        .replace('Shift', '⇧')
+        .replace('Command', '⌘');
+    }
+    shortcutEl.textContent = shortcut;
+  } else {
+    shortcutEl.textContent = '未設定';
+  }
+}
+
 // Initial render
 renderPrompts();
+updateShortcutDisplay();

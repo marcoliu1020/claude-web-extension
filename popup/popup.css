@@ -227,3 +227,12 @@ h1 {
   font-size: 11px;
   color: #888;
 }
+
+.shortcut-hint a {
+  color: #6366f1;
+  text-decoration: none;
+}
+
+.shortcut-hint a:hover {
+  text-decoration: underline;
+}
